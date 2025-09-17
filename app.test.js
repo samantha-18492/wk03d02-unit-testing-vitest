@@ -20,6 +20,7 @@ test("test if minus works", () => {
   expect(minus(3, 1)).toBe(2);
 });
 
+//describe can be used to group tests together
 describe("Sum tests", () => {
   test("add 1 to 5 to equal 6", () => {
     expect(sum(1, 5)).toBe(6);
@@ -28,4 +29,8 @@ describe("Sum tests", () => {
   test("add 5 to -2", () => {
     expect(sum(5, -2)).toBe(3);
   });
+});
+
+test("test if sum works", () => {
+  expect(sum("Hello", " world")).toBe("Hello world");
 });
